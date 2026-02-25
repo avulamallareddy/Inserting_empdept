@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>DeptToEmpPrefetch</h1>
+        {% for DEO in QSLDEO %}
+            <h1>{{DEO.Dname}}</h1>
+        {% if DEO.emp_set.all %}
+            <table border="3px">
+                <tr>
+                    <th>Ename</th>
+                    <th>Empno</th>
+                    <th>Sal</th>
+                </tr>
+                {% for EO in DEO.emp_set.all %}
+                        <tr>
+                            <td>{{EO.Ename}}</td>
+                            <td>{{EO.Empno}}</td>
+                            <td>{{EO.Sal}}</td>
+                        </tr>
+                    
+                {% endfor %}
+                
+            </table>
+        {% endif %}
+
+        {% endfor %}
+    </center>
+</body>
+</html>

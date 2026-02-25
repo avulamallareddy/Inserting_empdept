@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Insert To Dept Table</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <label for="dt">Deptno</label>
+            <input type="number" name="dt" id="dt">
+            <br>
+            <br>
+            <label for="dn">Dname</label>
+            <input type="text" name="dn" id="dn">
+            <br>
+            <br>
+
+            <label for="dl">Loc</label>
+            <input type="text" name="dl" id="dl">
+            <br>
+            <br>
+            <input type="submit" value="">
+
+        </form>
+    </center>
+</body>
+</html>

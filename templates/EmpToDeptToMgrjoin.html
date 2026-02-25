@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>EmpToDeptToMgrjoin</h1>
+        <table border="3px">
+            <tr>
+                <th>EmpEname</th>
+                <th>EmpEmpno</th>
+                <th>Empsal</th>
+
+                <th>Deptno</th>
+                <th>Dname</th>
+                <th>Loc</th>
+
+                <th>MgrEname</th>
+                <th>MgrEmpno</th>
+                <th>Mgrsal</th>
+            </tr>
+            {% for EDMO in QSLEDMO %}
+                <tr>
+                <td>{{EDMO.Ename}}</td>
+                <td>{{EDMO.Empno}}</td>
+                <td>{{EDMO.Sal}}</td>
+
+                <td>{{EDMO.Deptno.Deptno}}</td>
+                <td>{{EDMO.Deptno.Dnametno}}</td>
+                <td>{{EDMO.Deptno.Loc}}</td>
+
+                <td>{{EDMO.Mgr.Ename}}</td>
+                <td>{{EDMO.Mgr.Empno}}</td>
+                <td>{{EDMO.Mgr.Sal}}</td>
+                </tr>
+            {% endfor %}
+
+
+        </table>
+    </center>
+</body>
+</html>

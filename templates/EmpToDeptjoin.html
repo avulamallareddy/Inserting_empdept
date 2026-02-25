@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>dispaly_dept</h1>
+        <table border="3px">
+            <tr>
+                <th>Deptno</th>
+                <th>Empno</th>
+                <th>Ename</th>
+                <th>Sal</th>
+                <th>Job</th>
+                <th>Hiredate</th>
+                <th>Comm</th>
+                <th>Mgr</th>
+
+
+                <th>Deptno</th>
+                <th>Dname</th>
+                <th>Loc</th>
+            </tr>
+            {% for do in QLDO %}
+                <tr>
+                    <th>{{do.Deptno.Deptno}}</th>
+                    <th>{{do.Empno}}</th>
+                    <th>{{do.Ename}}</th>
+                    <th>{{do.Sal}}</th>
+                    <th>{{do.Job}}</th>
+                    <th>{{do.Hiredate}}</th>
+                    <th>{{do.Comm}}</th>
+                    <th>{{do.Mgr}}</th>
+
+                    <th>{{do.Deptno.Deptno}}</th>
+                    <th>{{do.Deptno.Dname}}</th>
+                    <th>{{do.Deptno.Loc}}</th>
+                </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>

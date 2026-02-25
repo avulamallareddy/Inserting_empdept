@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>
+        DisplayEmp Details
+        </h1>
+        <table border="3px">
+            <tr>
+                <th>Ename</th>
+                <th>Sal</th>
+                <th>Empno</th>
+                <th>Hiredate</th>
+                <th>Mgr</th>
+                <th>Comm</th>
+                <th>Deptno</th>
+            </tr>
+
+           {% for Eo in QLEO %}
+                <tr>
+                    <td>{{Eo.Ename}}</td>
+                    <td>{{Eo.Sal}}</td>
+                    <td>{{Eo.Empno}}</td>
+                    <td>{{Eo.Hiredate}}</td>
+                    <td>{{Eo.Mgr}}</td>
+                    <td>{{Eo.Comm}}</td>
+                    <td>{{Eo.Deptno}}</td>
+                </tr>
+           {% endfor %}
+        </table>
+    </center>
+    
+
+</body>
+</html>

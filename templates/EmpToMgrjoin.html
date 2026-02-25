@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>EmpToMgrjoin</h1>
+        <table border="3px">
+            <tr>
+                <th>EmpEmpno</th>
+                <th>EmpEname</th>
+                <th>EmpSal</th>
+                <th>EmpJob</th>
+                <th>EmpMgr</th>
+
+                <th>MgrEmpno</th>
+                <th>MgrEname</th>
+                <th>MgrSal</th>
+                <th>MgrJob</th>
+                <th>MgrMgr</th>
+            </tr>
+            {% for Emo in QLEMO %}
+                <tr>
+                    <th>{{Emo.Empno}}</th>
+                    <th>{{Emo.Ename}}</th>
+                    <th>{{Emo.Sal}}</th>
+                    <th>{{Emo.Job}}</th>
+                    <th>{{Emo.Mgr}}</th>
+
+                    <th>{{Emo.Mgr.Empno}}</th>      
+                    <th>{{Emo.Mgr.Ename}}</th>
+                    <th>{{Emo.Mgr.Sal}}</th>
+                    <th>{{Emo.Mgr.Job}}</th>
+                    <th>{{Emo.Mgr.Mgr}}</th>
+                </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>
